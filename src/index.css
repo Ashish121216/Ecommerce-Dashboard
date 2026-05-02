@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Component Styles */
+@import './styles/components/index.css';
+
+/* Custom Page Styles */
+@import './styles/pages/index.css';
