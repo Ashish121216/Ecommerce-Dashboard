@@ -34,7 +34,6 @@ export default function Dashboard() {
   }, []);
 
   const chartHeight = windowWidth < 395 ? 200 : 300;
-  const chartWidth = windowWidth < 395 ? 200 : 300;
 
   return (
     <div className="px-4 sm:px-6 lg:px-8 py-6 sm:py-8 space-y-6 sm:space-y-8">

@@ -16,7 +16,6 @@ import { ProductStockField } from '../../components/Products/ProductStockField';
 import { ProductRatingField } from '../../components/Products/ProductRatingField';
 import { ProductStatusField } from '../../components/Products/ProductStatusField';
 import { ProductFormButtons } from '../../components/Products/ProductFormButtons';
-import { PRODUCTS_KEY } from '../../store';
 
 export default function ProductForm() {
   const navigate = useNavigate();
