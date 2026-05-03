@@ -14,7 +14,6 @@ const initialState: OrdersState = {
   error: null,
 };
 
-// Async thunks
 export const fetchOrders = createAsyncThunk(
   'orders/fetchOrders',
   async () => {

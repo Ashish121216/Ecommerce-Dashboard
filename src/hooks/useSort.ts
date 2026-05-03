@@ -8,10 +8,6 @@ export interface UseSortResult {
   sortedData: Product[];
 }
 
-/**
- * Custom hook for sorting products
- * Supports sorting by multiple fields
- */
 export const useSort = (
   data: Product[],
   sortKey: SortKey | null = null,

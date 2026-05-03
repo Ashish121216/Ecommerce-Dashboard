@@ -11,20 +11,16 @@ export const CART_KEY = 'admin-dashboard-cart';
 /**
  * Custom persistence middleware
  * Saves products and orders to localStorage after each action
- * Note: We don't persist loading or error states
  */
 const persistenceMiddleware = (store: any) => (next: any) => (action: any) => {
   const result = next(action);
 
-  // Save products to localStorage
   const productsState = store.getState().products.items;
   localStorage.setItem(PRODUCTS_KEY, JSON.stringify(productsState));
 
-  // Save orders to localStorage
   const ordersState = store.getState().orders.items;
   localStorage.setItem(ORDERS_KEY, JSON.stringify(ordersState));
 
-  // Save cart to localStorage
   const cartState = store.getState().cart.items;
   localStorage.setItem(CART_KEY, JSON.stringify(cartState));
 
@@ -55,7 +51,6 @@ export const loadPersistedState = () => {
   }
 };
 
-// Create store
 export const store = configureStore({
   reducer: {
     products: productsReducer,
@@ -83,6 +78,5 @@ export const rehydrateStore = (store: any) => {
   }
 };
 
-// Export types
 export type RootState = ReturnType<typeof store.getState>;
 export type AppDispatch = typeof store.dispatch;

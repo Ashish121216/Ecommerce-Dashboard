@@ -1,9 +1,5 @@
 import { useState, useEffect } from 'react';
 
-/**
- * Custom hook for debounced values
- * Delays value updates until user stops typing/changing
- */
 export const useDebounce = <T,>(value: T, delay: number): T => {
   const [debouncedValue, setDebouncedValue] = useState<T>(value);
 

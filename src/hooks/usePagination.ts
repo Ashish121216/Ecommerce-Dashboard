@@ -9,10 +9,6 @@ export interface UsePaginationResult<T> {
   prevPage: () => void;
 }
 
-/**
- * Custom hook for pagination
- * Divides data into pages and provides navigation
- */
 export const usePagination = <T,>(
   data: T[],
   pageSize: number = 10
