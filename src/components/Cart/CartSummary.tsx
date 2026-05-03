@@ -36,8 +36,8 @@ export const CartSummary = ({
   onClearCart,
 }: CartSummaryProps) => {
   return (
-    <div className="bg-white rounded-lg shadow p-6 sticky top-6 space-y-4">
-      <h2 className="text-lg font-bold text-gray-900">Order Summary</h2>
+    <div className="bg-white rounded-lg shadow p-4 sm:p-6 sticky top-6 space-y-3 sm:space-y-4">
+      <h2 className="text-base sm:text-lg font-bold text-gray-900">Order Summary</h2>
 
       <CartErrorMessages cartError={cartError} submitError={submitError} />
 

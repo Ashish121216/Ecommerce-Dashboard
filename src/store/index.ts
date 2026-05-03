@@ -4,9 +4,9 @@ import ordersReducer, { setOrders } from './slices/ordersSlice';
 import cartReducer, { setCartItems } from './slices/cartSlice';
 
 // Persistence keys
-const PRODUCTS_KEY = 'admin-dashboard-products';
-const ORDERS_KEY = 'admin-dashboard-orders';
-const CART_KEY = 'admin-dashboard-cart';
+export const PRODUCTS_KEY = 'admin-dashboard-products';
+export const ORDERS_KEY = 'admin-dashboard-orders';
+export const CART_KEY = 'admin-dashboard-cart';
 
 /**
  * Custom persistence middleware
@@ -66,10 +66,7 @@ export const store = configureStore({
     getDefaultMiddleware().concat(persistenceMiddleware),
 });
 
-/**
- * Rehydrate store with persisted data
- * Call this in App component on mount
- */
+
 export const rehydrateStore = (store: any) => {
   const { products, orders, cart } = loadPersistedState();
   

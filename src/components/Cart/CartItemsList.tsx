@@ -26,25 +26,25 @@ export const CartItemsList = ({
   }
 
   return (
-    <div className="space-y-3 max-h-64 overflow-y-auto">
+    <div className="space-y-2 sm:space-y-3 max-h-64 overflow-y-auto">
       {cartWithDetails.map((item) => (
         <div
           key={item.productId}
-          className="p-3 bg-gray-50 rounded-lg space-y-2"
+          className="p-3 sm:p-4 bg-gray-50 rounded-lg space-y-2"
         >
-          <div className="flex justify-between items-start">
+          <div className="flex justify-between items-start gap-2">
             <div>
-              <p className="font-medium text-gray-900">
+              <p className="font-medium text-xs sm:text-sm text-gray-900">
                 {item.product?.name}
               </p>
-              <p className="text-sm text-gray-600">
+              <p className="text-xs text-gray-600">
                 ₹{item.product?.price || 0} each
               </p>
             </div>
             <button
               type="button"
               onClick={() => onRemoveItem(item.productId)}
-              className="text-red-600 hover:text-red-900 text-sm font-medium"
+              className="text-red-600 hover:text-red-900 text-xs sm:text-sm font-medium whitespace-nowrap"
             >
               Remove
             </button>

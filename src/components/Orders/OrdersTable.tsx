@@ -11,7 +11,7 @@ export function OrdersTable({ orders }: OrdersTableProps) {
       <table className="w-full">
         <thead className="bg-gray-50 border-b border-gray-200">
           <tr>
-            <th className="px-6 py-3 text-left text-sm font-semibold text-gray-900">
+            <th className="px-4 sm:px-6 py-3 text-left text-xs sm:text-sm font-semibold text-gray-900">
               Order ID
             </th>
             <th className="px-6 py-3 text-left text-sm font-semibold text-gray-900">

@@ -15,14 +15,14 @@ export const ResultsInfo = ({
 
   if (currentPage && totalPages) {
     return (
-      <div className="text-sm text-gray-600">
+      <div className="text-xs sm:text-sm text-gray-600">
         Showing {itemCount} of {itemCount} {label} (Page {currentPage} of {totalPages})
       </div>
     );
   }
 
   return (
-    <div className="text-sm text-gray-600">
+    <div className="text-xs sm:text-sm text-gray-600">
       Showing {itemCount} {label}
     </div>
   );

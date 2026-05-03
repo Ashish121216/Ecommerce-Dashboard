@@ -6,8 +6,8 @@ interface ProductRatingFieldProps {
 
 export const ProductRatingField = ({ value, onChange, error }: ProductRatingFieldProps) => {
   return (
-    <div className="mb-6">
-      <label className="block text-sm font-medium text-gray-700 mb-2">
+    <div className="mb-4 sm:mb-6">
+      <label className="block text-sm font-medium text-gray-700 mb-1 sm:mb-2">
         Rating (1-5) *
       </label>
       <input

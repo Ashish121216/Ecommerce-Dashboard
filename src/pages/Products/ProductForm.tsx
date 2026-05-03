@@ -16,6 +16,7 @@ import { ProductStockField } from '../../components/Products/ProductStockField';
 import { ProductRatingField } from '../../components/Products/ProductRatingField';
 import { ProductStatusField } from '../../components/Products/ProductStatusField';
 import { ProductFormButtons } from '../../components/Products/ProductFormButtons';
+import { PRODUCTS_KEY } from '../../store';
 
 export default function ProductForm() {
   const navigate = useNavigate();
@@ -97,11 +98,10 @@ export default function ProductForm() {
             id,
             updates: formData,
           })
-        ).unwrap();
+        ).unwrap()
       } else {
         await dispatch(createProduct(formData)).unwrap();
       }
-
       navigate('/products');
     } catch (error) {
       console.error('Error saving product:', error);
@@ -115,10 +115,10 @@ export default function ProductForm() {
   };
 
   return (
-    <div className="max-w-2xl mx-auto">
+    <div className="px-4 sm:px-6 lg:px-8 py-6 sm:py-8 max-w-2xl mx-auto">
       <ProductFormHeader isEdit={isEdit} />
 
-      <form onSubmit={handleSubmit} className="bg-white rounded-lg shadow p-6">
+      <form onSubmit={handleSubmit} className="bg-white rounded-lg shadow p-4 sm:p-6 lg:p-8 mt-4 sm:mt-6">
         <ProductFormErrorAlert message={errors.submit || ''} />
 
         <ProductNameField

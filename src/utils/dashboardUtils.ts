@@ -37,7 +37,7 @@ export const useOrdersPerDay = (orders: Order[], days: number = 7) => {
       date.setDate(date.getDate() - i);
       const dateStr = date.toISOString().split('T')[0];
 
-      const count = orders.filter(o => o.createdAt === dateStr).length;
+      const count = orders.filter(o => o.createdAt == dateStr).length;
       const dayName = date.toLocaleDateString('en-US', { weekday: 'short' });
 
       data.push({

@@ -38,7 +38,7 @@ export const ProductsFilters = ({
   onSort,
 }: ProductsFiltersProps) => {
   return (
-    <div className="bg-white rounded-lg shadow p-4 space-y-4">
+    <div className="bg-white rounded-lg shadow p-4 sm:p-6 space-y-3 sm:space-y-4">
       {/* Search */}
       <div>
         <input
@@ -96,8 +96,8 @@ export const ProductsFilters = ({
 
       {/* Sort */}
       <div className="flex flex-col gap-2 sm:flex-row sm:items-center">
-        <label className="text-sm font-medium text-gray-700">Sort by:</label>
-        <div className="flex gap-2">
+        <label className="flex text-sm font-medium text-gray-700">Sort by:</label>
+        <div className="flex flex-wrap gap-2">
           {sortOptions.map((option) => (
             <button
               key={option.key}

@@ -6,8 +6,8 @@ interface ProductStockFieldProps {
 
 export const ProductStockField = ({ value, onChange, error }: ProductStockFieldProps) => {
   return (
-    <div className="mb-6">
-      <label className="block text-sm font-medium text-gray-700 mb-2">
+    <div className="mb-4 sm:mb-6">
+      <label className="block text-sm font-medium text-gray-700 mb-1 sm:mb-2">
         Stock Quantity *
       </label>
       <input
